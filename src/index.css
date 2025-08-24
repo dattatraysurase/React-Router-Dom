@@ -1,0 +1,45 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  color: black;
+}
+body{
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(27, 25, 25);
+  
+}
+.navbar{
+  font-size: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -250px;
+  gap: 30px;
+  top: 0;
+  color: white;
+ 
+}
+Link{
+  text-decoration: none;
+  color: white;
+}
+
+.main-text{
+  display: flex;
+  align-items: center;
+  font-size: 2.5rem;
+  
+  justify-content: center;
+  margin-top: 400px;
+}
+.main-text h1{
+  color: white;
+}
